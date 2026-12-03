@@ -1,0 +1,196 @@
+:root {
+    color-scheme: light;
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --text: #1e293b;
+    --muted: #64748b;
+    --surface: #ffffff;
+    --background: #f1f5f9;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    padding: 2rem 1rem;
+    background: linear-gradient(135deg, #0f172a, #1d4ed8);
+    color: var(--surface);
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: clamp(1.7rem, 5vw, 2.5rem);
+}
+
+nav {
+    margin-top: 1rem;
+}
+
+nav a {
+    color: var(--surface);
+}
+
+main {
+    width: min(calc(100% - 2rem), 900px);
+    margin: 2rem auto;
+}
+
+#message {
+    padding: 0.9rem 1rem;
+    border-radius: 0.65rem;
+}
+
+#message {
+    min-height: 1rem;
+    color: var(--primary-dark);
+    font-weight: 600;
+}
+
+.panel {
+    margin: 1.5rem 0;
+    padding: clamp(1rem, 4vw, 2rem);
+    border: 1px solid #e2e8f0;
+    border-radius: 1rem;
+    background: var(--surface);
+    box-shadow: 0 10px 24px rgb(15 23 42 / 6%);
+}
+
+h2 {
+    margin-top: 0;
+}
+
+form {
+    display: grid;
+    gap: 0.6rem;
+}
+
+label {
+    margin-top: 0.4rem;
+    font-weight: 650;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.55rem;
+    background: #f8fafc;
+    color: var(--text);
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.form-actions,
+.product-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.form-actions {
+    margin-top: 0.75rem;
+}
+
+button {
+    min-height: 2.5rem;
+    padding: 0.55rem 0.9rem;
+    border: 0;
+    border-radius: 0.55rem;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 650;
+}
+
+.primary-button {
+    background: var(--primary);
+    color: var(--surface);
+}
+
+.primary-button:hover {
+    background: var(--primary-dark);
+}
+
+.secondary-button,
+.edit-button {
+    background: #e2e8f0;
+    color: var(--text);
+}
+
+.delete-button {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.product-list {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.product-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.7rem;
+}
+
+.product-item h3,
+.product-item p {
+    margin: 0;
+}
+
+.product-item p {
+    color: var(--muted);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid #fbbf24;
+    outline-offset: 3px;
+}
+
+@media (max-width: 560px) {
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0.25rem;
+    }
+
+    .product-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

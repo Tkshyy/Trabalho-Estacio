@@ -1,0 +1,31 @@
+TECHNOVA - COMO RODAR PELO VS CODE
+
+Este projeto usa HTML, CSS, JavaScript e PHP. Nao usa MySQL nem outro banco de dados.
+O PHP guarda produtos e mensagens em arquivos JSON dentro da pasta dados.
+
+1. Abra a pasta do projeto no VS Code.
+2. Pressione Ctrl+Shift+P e escolha "Tasks: Run Task".
+3. Selecione "Iniciar site com PHP".
+4. Abra http://127.0.0.1:8000/produtos.html no navegador.
+5. Para cadastrar, editar ou excluir produtos, abra "Gerenciar produtos".
+6. Para parar o servidor, volte ao terminal da tarefa e pressione Ctrl+C.
+
+Como alternativa, abra o terminal do VS Code na pasta do projeto e execute:
+php -S 127.0.0.1:8000 -t .
+
+O Live Server nao executa PHP. Use o servidor PHP acima ou o Apache do XAMPP.
+
+O arquivo api/produtos.php oferece as operacoes de consulta, cadastro, edicao e exclusao.
+O JavaScript conversa com essa API usando fetch (AJAX).
+As mensagens de contato sao salvas no arquivo dados/mensagens.json.
+Os arquivos de dados sao criados automaticamente na primeira utilizacao.
+
+Se os arquivos nao forem criados, confira se o PHP tem permissao para gravar
+na pasta do projeto. Nao abra a pagina diretamente com duplo clique:
+o PHP precisa ser executado por um servidor.
+
+IMPORTANTE:
+- O painel administrativo nao tem login. Use somente em ambiente local.
+- Nao publique este exemplo na internet sem adicionar autenticacao e protecoes.
+- O pagamento continua sendo apenas uma simulacao; nao recebe cartao nem cobra.
+- O carrinho fica salvo no navegador.
